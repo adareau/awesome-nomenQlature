@@ -1,23 +1,23 @@
-name,url,flag,country,description,emojis
-AQT,https://www.aqt.eu/,🇦🇹,AT,Building QPUs with ions,💤
-ClassiQ,https://www.classiq.io/,🇮🇱,IL,Programming QPUs,💱
-DiraQ,https://www.diraq.com/,🇦🇺,AU,Building QPUs with cold silicon,🧑‍🔬 💱 🐨
-EleQtron,https://eleqtron.com/,🇩🇪,DE,Building QPUs with ions,⚛️ 💱
-InfleQtion,https://infleqtion.com/,🇺🇸,US,Building quantum stuff with atoms,🚀
-IonQ,https://www.ionq.com/,🇺🇸,US,Building QPUs with ions,🗿
-IQM,https://iqm.tech/,🇫🇮,FI,Building QPUs with cold electrons,🧠
-PasQal,https://www.pasqal.com/,🇫🇷,FR,Building QPUs with atoms,🧑‍🔬 💱
-PsiQuantum,https://www.psiquantum.com/,🇺🇸,US,Building QPUs with photons,💤 ⚛️
-PlanQC,https://planqc.eu,🇩🇪,DE,Building QPUs with (different) atoms,🧑‍🔬
-Q-CTRL,https://q-ctrl.com/,🇦🇺,AU,Programming QPUs,🗿 🐨
-QPerfect,https://www.qperfect.io/,🇫🇷,FR,Programming QPUs,🚀
-Qraken Quantum,https://www.qraken-quantum.com,🇦🇹,AT,Linking quantum stuff with photons,🐈 💞 💤
-Qsensato,https://qsensato.com/,🇮🇹,IT,Sensing stuff with atoms,🗿
-Quandela,https://www.quandela.com,🇫🇷,FR,Building QPUs with photons,🧑‍🔬
-QuEra,https://www.quera.com/,🇺🇸,US,Building QPUs with atoms,🚀
-Qunnect,https://www.qunnect.inc/,🇺🇸,US,Linking quantum stuff,🗣️
-Quobly,https://www.quobly.io/,🇫🇷,FR,Building QPUs with cold silicon,🧠
-Quokka Quantum,https://www.quokkacomputing.com/,🇦🇺,AU,Selling QPUs moqups,🐈 💤 🐨 💞
-ViQthor,https://viqthor.com/,🇫🇷,FR,Dealing with MW photons,🧑
-WelinQ,https://www.welinq.fr/,🇫🇷,FR,Linking QPUs with photons and atoms,🗣️
-AngelQ,https://angelquantum.com/,🇸🇬,SG,Algorithming qubits efficiently,🧙
+name,url,country,description,tags
+AQT,https://www.aqt.eu/,AT,Building QPUs with ions,quantum
+ClassiQ,https://www.classiq.io/,IL,Programming QPUs,swap
+DiraQ,https://www.diraq.com/,AU,Building QPUs with cold silicon,scientist swap australia
+EleQtron,https://eleqtron.com/,DE,Building QPUs with ions,physics swap
+InfleQtion,https://infleqtion.com/,US,Building quantum stuff with atoms,power
+IonQ,https://www.ionq.com/,US,Building QPUs with ions,notclear
+IQM,https://iqm.tech/,FI,Building QPUs with cold electrons,complex
+PasQal,https://www.pasqal.com/,FR,Building QPUs with atoms,scientist swap
+PsiQuantum,https://www.psiquantum.com/,US,Building QPUs with photons,quantum physics
+PlanQC,https://planqc.eu,DE,Building QPUs with (different) atoms,scientist
+Q-CTRL,https://q-ctrl.com/,AU,Programming QPUs,notclear australia
+QPerfect,https://www.qperfect.io/,FR,Programming QPUs,power
+Qraken Quantum,https://www.qraken-quantum.com,AT,Linking quantum stuff with photons,animal couple quantum
+Qsensato,https://qsensato.com/,IT,Sensing stuff with atoms,notclear
+Quandela,https://www.quandela.com,FR,Building QPUs with photons,scientist
+QuEra,https://www.quera.com/,US,Building QPUs with atoms,power
+Qunnect,https://www.qunnect.inc/,US,Linking quantum stuff,action
+Quobly,https://www.quobly.io/,FR,Building QPUs with cold silicon,complex
+Quokka Quantum,https://www.quokkacomputing.com/,AU,Selling QPUs moqups,animal quantum australia couple
+ViQthor,https://viqthor.com/,FR,Dealing with MW photons,people
+WelinQ,https://www.welinq.fr/,FR,Linking QPUs with photons and atoms,action
+AngelQ,https://angelquantum.com/,SG,Algorithming qubits efficiently,magic
