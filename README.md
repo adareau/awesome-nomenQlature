@@ -42,7 +42,7 @@ A list of quantum stuff with Q in their names
 - [**Q**Perfect](https://www.qperfect.io/) 🇫🇷 - Programming QPUs. 🚀 ⟩
 - [**Q**raken **Q**uantum](https://www.qraken-quantum.com) 🇦🇹 - Linking quantum stuff with photons. 🐈 ⟩ 💞 ⟩ 💤 ⟩
 - [**Q**sensato](https://qsensato.com/) 🇮🇹 - Sensing stuff with atoms. 🗿 ⟩
-- [**Q**uandela](https://www.quandela.com) 🇫🇷 - Building QPUs with photons. 🧑‍🔬 ⟩
+- [**Q**uandela](https://www.quandela.com) 🇫🇷 - Building QPUs with photons. ⚛️ ⟩ 💱 ⟩
 - [**Q**uEra](https://www.quera.com/) 🇺🇸 - Building QPUs with atoms. 🚀 ⟩
 - [**Q**unnect](https://www.qunnect.inc/) 🇺🇸 - Linking quantum stuff. 🗣️ ⟩
 - [**Q**uobly](https://www.quobly.io/) 🇫🇷 - Building QPUs with cold silicon. 🧠 ⟩
