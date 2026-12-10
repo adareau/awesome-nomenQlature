@@ -1,3 +1,6 @@
 name,url,country,description,tags
 aQcess,https://aqcess.cesq.fr/,FR,Building QPUs with atoms,swap
 atomQtrl,https://www.atomqtrl.fr/,FR,Providing lasers for quantum stuff with atoms,whatwedo
+PROQCIMA,https://quantique.france2030.gouv.fr/acces-aux-marches/programme-proqcima/,FR,Funding French QPUs,space
+Q-NEKO,https://q-neko.com/,JP,QPUs without borders,animal notclear
+Q-PLANET,https://cordis.europa.eu/project/id/101291743,FR,Making chips for quantum stuff with atoms,space quantum

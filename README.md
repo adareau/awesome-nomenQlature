@@ -25,6 +25,8 @@ A list of quantum stuff with Q in their names
 - ⚛️ ⟩ it's physi**Q**al
 - 🐨 ⟩ qomes from Down Under
 - 🧙 ⟩ it's magi**Q**al
+- 🪐 ⟩ cosmi**Q**
+- 🌐 ⟩ lost in translation
 
 ## Qompanies
 - [Angel**Q**](https://angelquantum.com/) 🇸🇬 - Algorithming qubits efficiently. 🧙 ⟩
@@ -35,22 +37,33 @@ A list of quantum stuff with Q in their names
 - [Infle**Q**tion](https://infleqtion.com/) 🇺🇸 - Building quantum stuff with atoms. 🚀 ⟩
 - [Ion**Q**](https://www.ionq.com/) 🇺🇸 - Building QPUs with ions. 🗿 ⟩
 - [I**Q**M](https://iqm.tech/) 🇫🇮 - Building QPUs with cold electrons. 🧠 ⟩
+- [Mem**Q**](https://memq.tech/) 🇺🇸 - Linking quantum stuff with quantum stuff. 🏷️ ⟩
 - [Pas**Q**al](https://www.pasqal.com/) 🇫🇷 - Building QPUs with atoms. 🧑‍🔬 ⟩ 💱 ⟩
 - [Plan**Q**C](https://planqc.eu) 🇩🇪 - Building QPUs with (different) atoms. 🧑‍🔬 ⟩
 - [Psi**Q**uantum](https://www.psiquantum.com/) 🇺🇸 - Building QPUs with photons. 💤 ⟩ ⚛️ ⟩
 - [**Q**-CTRL](https://q-ctrl.com/) 🇦🇺 - Programming QPUs. 🗿 ⟩ 🐨 ⟩
+- [**Q**blox](https://www.qblox.com/) 🇳🇱 - Controlling QPUs. 🗿 ⟩
+- [**Q**ilimanjaro](https://www.qilimanjaro.tech/) 🇪🇸 - Building QPUs with cold electrons. 💱 ⟩
+- [**Q**Mill](https://qmill.com/) 🇫🇮 - Algorithming QPUs. 🗿 ⟩
 - [**Q**Perfect](https://www.qperfect.io/) 🇫🇷 - Programming QPUs. 🚀 ⟩
 - [**Q**raken **Q**uantum](https://www.qraken-quantum.com) 🇦🇹 - Linking quantum stuff with photons. 🐈 ⟩ 💞 ⟩ 💤 ⟩
 - [**Q**sensato](https://qsensato.com/) 🇮🇹 - Sensing stuff with atoms. 🗿 ⟩
 - [**Q**uandela](https://www.quandela.com) 🇫🇷 - Building QPUs with photons. ⚛️ ⟩ 💱 ⟩
+- [**Q**uantWare](https://quantware.com/) 🇳🇱 - Building QPUs with cold electrons. 💤 ⟩
 - [**Q**uEra](https://www.quera.com/) 🇺🇸 - Building QPUs with atoms. 🚀 ⟩
 - [**Q**unnect](https://www.qunnect.inc/) 🇺🇸 - Linking quantum stuff. 🏷️ ⟩
 - [**Q**uobly](https://www.quobly.io/) 🇫🇷 - Building QPUs with cold silicon. 🧠 ⟩
 - [**Q**uokka **Q**uantum](https://www.quokkacomputing.com/) 🇦🇺 - Selling QPUs moqups. 🐈 ⟩ 💤 ⟩ 🐨 ⟩ 💞 ⟩
+- [Semi**Q**on](https://www.semiqon.com/) 🇫🇮 - Building QPUs with silicon. 💱 ⟩ 🌐 ⟩
+- [Sparrow **Q**uantum](https://sparrowquantum.com/) 🇩🇰 - Making single photons. 🐈 ⟩ 💤 ⟩
 - [Vi**Q**thor](https://viqthor.com/) 🇫🇷 - Dealing with MW photons. 🧑 ⟩
 - [Welin**Q**](https://www.welinq.fr/) 🇫🇷 - Linking QPUs with photons and atoms. 🏷️ ⟩
+- [Zuri**Q**](https://zuriq.com/) 🇨🇭 - Building QPUs with ions. 💱 ⟩
 
 ## ProjeQts
 - [a**Q**cess](https://aqcess.cesq.fr/) 🇫🇷 - Building QPUs with atoms. 💱 ⟩
 - [atom**Q**trl](https://www.atomqtrl.fr/) 🇫🇷 - Providing lasers for quantum stuff with atoms. 🏷️ ⟩
+- [PRO**Q**CIMA](https://quantique.france2030.gouv.fr/acces-aux-marches/programme-proqcima/) 🇫🇷 - Funding French QPUs. 🪐 ⟩
+- [**Q**-NEKO](https://q-neko.com/) 🇯🇵 - QPUs without borders. 🐈 ⟩ 🗿 ⟩
+- [**Q**-PLANET](https://cordis.europa.eu/project/id/101291743) 🇫🇷 - Making chips for quantum stuff with atoms. 🪐 ⟩ 💤 ⟩
 <!-- list-end -->
