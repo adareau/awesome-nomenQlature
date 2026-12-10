@@ -16,7 +16,7 @@ A list of quantum stuff with Q in their names
 - 🚀 ⟩ power name
 - 🐈 ⟩ zoologi**Q**
 - 🗿 ⟩ a **Q** has been put here; it's not entirely qlear why
-- 🗣️ ⟩ we say what we do
+- 🏷️ ⟩ literally what we do with a **Q**
 - 💞 ⟩ **Q**-qouple
 - 🧑 ⟩ named after _somebody_
 - 💤 ⟩ **Q** is for **Q**uantum
@@ -44,13 +44,13 @@ A list of quantum stuff with Q in their names
 - [**Q**sensato](https://qsensato.com/) 🇮🇹 - Sensing stuff with atoms. 🗿 ⟩
 - [**Q**uandela](https://www.quandela.com) 🇫🇷 - Building QPUs with photons. ⚛️ ⟩ 💱 ⟩
 - [**Q**uEra](https://www.quera.com/) 🇺🇸 - Building QPUs with atoms. 🚀 ⟩
-- [**Q**unnect](https://www.qunnect.inc/) 🇺🇸 - Linking quantum stuff. 🗣️ ⟩
+- [**Q**unnect](https://www.qunnect.inc/) 🇺🇸 - Linking quantum stuff. 🏷️ ⟩
 - [**Q**uobly](https://www.quobly.io/) 🇫🇷 - Building QPUs with cold silicon. 🧠 ⟩
 - [**Q**uokka **Q**uantum](https://www.quokkacomputing.com/) 🇦🇺 - Selling QPUs moqups. 🐈 ⟩ 💤 ⟩ 🐨 ⟩ 💞 ⟩
 - [Vi**Q**thor](https://viqthor.com/) 🇫🇷 - Dealing with MW photons. 🧑 ⟩
-- [Welin**Q**](https://www.welinq.fr/) 🇫🇷 - Linking QPUs with photons and atoms. 🗣️ ⟩
+- [Welin**Q**](https://www.welinq.fr/) 🇫🇷 - Linking QPUs with photons and atoms. 🏷️ ⟩
 
 ## ProjeQts
 - [a**Q**cess](https://aqcess.cesq.fr/) 🇫🇷 - Building QPUs with atoms. 💱 ⟩
-- [atom**Q**trl](https://www.atomqtrl.fr/) 🇫🇷 - Providing lasers for quantum stuff with atoms. 🗣️ ⟩
+- [atom**Q**trl](https://www.atomqtrl.fr/) 🇫🇷 - Providing lasers for quantum stuff with atoms. 🏷️ ⟩
 <!-- list-end -->
